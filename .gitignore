@@ -1,0 +1,37 @@
+# Compiled files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+
+# Build directories
+build/
+out/
+bin/
+Debug/
+Release/
+x64/
+x86/
+*.vcxproj
+*.sln
+*.vcxproj.filters
+*.user
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# VCPKG
+vcpkg_installed/
+
+# DLL files (если хотите их тоже игнорировать)
+*.dll
+
+# IDE files
+.vs/
+.idea/
+*.suo
+*.njsproj
+*.sln
+*.vcxproj.*
